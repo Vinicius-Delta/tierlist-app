@@ -1,7 +1,7 @@
 {
   "name": "tier-list",
   "productName": "Tierlist",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Personal IMDb tier list maker",
   "author": "Tierlist",
   "license": "MIT",

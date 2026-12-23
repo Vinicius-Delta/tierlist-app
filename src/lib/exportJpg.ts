@@ -4,6 +4,9 @@ import { computeBoardLabelLayout, type FittedLabel } from './tierLabelFit';
 import type { WrappedStats } from './wrappedStats';
 import type { Item, JpgFilePayload, Tier, TierList } from '@/types';
 
+/** Printed in the footer of exported images. */
+export const PROJECT_LINK = 'github.com/Vinicius-Delta/tierlist-app';
+
 const FONT_DISPLAY = '"Bricolage Grotesque", "Geist Variable", "Geist", system-ui, sans-serif';
 const FONT_SANS = '"Geist Variable", "Geist", system-ui, sans-serif';
 const FONT_MONO = '"Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace';
@@ -498,7 +501,7 @@ export async function renderFullBoardCanvas(
       ctx.textBaseline = 'alphabetic';
       ctx.fillText('IMDb export · Tierlist', outerPadX, fy);
       ctx.textAlign = 'right';
-      ctx.fillText('tierlist.app', width - outerPadX, fy);
+      ctx.fillText(PROJECT_LINK, width - outerPadX, fy);
       ctx.textAlign = 'left';
     }
 
@@ -522,7 +525,7 @@ export function buildDefaultWrappedConfigs(list: TierList, stats: WrappedStats):
       eligible: hasAnyItems,
       ineligibleReason: hasAnyItems ? undefined : 'Rank at least 1 title to generate Cover.',
       headline: `${stats.bucketLabel}.\nRanked.`,
-      subcopy: 'tierlist.app',
+      subcopy: PROJECT_LINK,
     },
     {
       id: 'c2',
@@ -812,7 +815,7 @@ export async function renderWrappedCardCanvas(
         12
       );
 
-      drawWrappedFooter(ctx, config.subcopy || 'tierlist.app', formatWrappedDate(list.updatedAt), '#5b5850');
+      drawWrappedFooter(ctx, config.subcopy || PROJECT_LINK, formatWrappedDate(list.updatedAt), '#5b5850');
     } else if (config.id === 'c2') {
       ctx.fillStyle = '#f6f4ee';
       ctx.fillRect(0, 0, W, H);
@@ -1111,7 +1114,7 @@ export async function renderWrappedCardCanvas(
       ctx.lineWidth = 1.5;
       ctx.stroke();
 
-      drawWrappedFooter(ctx, 'tierlist.app', `${cardPosition} / ${totalEnabled}`, '#5b5850');
+      drawWrappedFooter(ctx, PROJECT_LINK, `${cardPosition} / ${totalEnabled}`, '#5b5850');
     }
 
     return canvas;

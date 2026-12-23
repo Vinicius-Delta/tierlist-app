@@ -164,7 +164,7 @@ describe('exportJpg custom tier and list name rendering', () => {
     const configs = buildDefaultWrappedConfigs(list, stats);
     const c1 = configs.find((c) => c.id === 'c1')!;
 
-    expect(c1.subcopy).toBe('tierlist.app');
+    expect(c1.subcopy).toBe('github.com/Vinicius-Delta/tierlist-app');
 
     await renderWrappedCardCanvas(list, stats, c1, 1, 3);
 
