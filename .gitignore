@@ -1,0 +1,19 @@
+node_modules/
+dist/
+dist-electron/
+out/
+release/
+.vitest-cache/
+.env
+.env.*
+!.env.example
+
+# Personal Tierlist data
+/data/
+/session/
+/posters/
+/gallery/
+/library*.json
+/settings.json
+/*.csv
+*backup*.json

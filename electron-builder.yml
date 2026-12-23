@@ -1,0 +1,13 @@
+appId: io.github.vinicius-delta.tierlist
+productName: Tierlist
+directories:
+  output: release
+win:
+  icon: resources/icon.ico
+nsis:
+  artifactName: Tierlist-${version}-Setup.${ext}
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  deleteAppDataOnUninstall: false
+  differentialPackage: false
