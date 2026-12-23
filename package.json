@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "description": "Personal IMDb tier list maker",
   "author": "Tierlist",
+  "license": "MIT",
   "private": true,
   "main": "dist-electron/electron/main.js",
   "scripts": {

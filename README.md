@@ -25,3 +25,7 @@ This writes two files to `release/`:
 - **`Tierlist-<version>-portable.zip`**: unzip and run `Tierlist.exe`. Lists are saved in a `data` folder next to it.
 
 The builds are unsigned, so Windows may show a SmartScreen warning.
+
+## License
+
+[MIT](LICENSE)
